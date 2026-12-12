@@ -9,7 +9,7 @@ Across these projects, I learned how to prepare data, choose machine learning me
 I used generative AI during these projects to clarify concepts, help draft and debug code, and improve the organization of my explanations. I ran code in Google Colab and reviewed the outputs so I could check whether the suggestions worked for the assignment. I also revised the explanations to reflect my own understanding and documented AI assistance where required. I remain responsible for the final code, analysis, and conclusions in this portfolio.<br>
 
 ## Projects Completed in This Course<br>
-1. [Project 1 — Chapter 1: Machine Learning Review (Drive folder)](https://drive.google.com/drive/folders/1zPNLSCmZMxbHhDKcM1xobX96ipYA_a-4)<br>
+1. [Project 1 — Chapter 1: Machine Learning Review (Word document)](https://docs.google.com/document/d/1YnhWA0jMELynDNpSePR0N0LI4gchL7qP/edit)<br>
 2. [Project 2 — Chapter 3: Classification](https://colab.research.google.com/drive/10At6AC41tVxv-fbt8nNUvBJlZdMSjXI8)<br>
 3. [Project 3 — Chapter 5: Support Vector Machines](https://colab.research.google.com/drive/1AZG1Xb2j0cCerQ4t0WeuvvlPAPxQRMmg)<br>
 4. [Project 4 — Chapter 6: Decision Trees](https://colab.research.google.com/drive/1S-5yo14teqQKjhhGuOqhcVamWatUVfCK)<br>
